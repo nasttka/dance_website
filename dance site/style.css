@@ -1,0 +1,578 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* 🔥 HEADER */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #000;
+}
+
+header h1 {
+    font-size: 60px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 18px;
+}
+
+/* 💃 HERO IMAGE */
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* 🎭 CARDS (стилі танців) */
+.styles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.card h2 {
+    padding: 15px;
+}
+
+.card a {
+    display: block;
+    margin: 15px;
+    padding: 12px;
+    text-align: center;
+    background: #ff0077;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #ff4da6;
+}
+
+/* 💌 STUDIO BLOCK */
+.studio {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.studio h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.studio p {
+    color: #bbb;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+/* 📦 BOX */
+.studio-box {
+    margin: 0 auto;
+    max-width: 500px;
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 0, 120, 0.2);
+}
+
+/* 📲 INSTAGRAM BUTTON */
+.insta-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 25px;
+    background: linear-gradient(45deg, #ff0080, #ff6a00);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.insta-btn:hover {
+    transform: scale(1.08);
+    opacity: 0.9;
+}
+.style-page {
+    text-align: center;
+    padding: 40px;
+}
+
+.style-page img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 20px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #ff0077;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+/* головне зображення */
+section img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+/* текст під фото */
+section p {
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* кнопка назад */
+a {
+  display: block;
+  text-align: center;
+  margin: 30px auto;
+  color: #ffcc00;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+section {
+  padding: 20px;
+}
+
+section img {
+  width: 100%;
+  max-width: 900px;
+  height: 500px;
+  object-fit: cover;
+  object-position: center 20%; /* 🔥 ключова штука */
+  display: block;
+  margin: 0 auto;
+  border-radius: 16px;
+}
+section {
+  padding: 20px;
+}
+section img {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+/* секція */
+section {
+  padding: 20px;
+  text-align: center;
+}
+
+/* картинка (однаково для всіх сторінок) */
+section img {
+  width: 100%;
+  max-width: 900px;
+  height: 500px;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* текст */
+section p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* назад */
+a {
+  display: block;
+  text-align: center;
+  margin: 30px auto;
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* заголовок */
+header {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+/* секція */
+section {
+  padding: 20px;
+  text-align: center;
+}
+
+/* фото */
+section img {
+  width: 100%;
+  max-width: 900px;
+  height: 500px;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* текст */
+section p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* назад */
+a {
+  display: block;
+  text-align: center;
+  margin: 30px auto;
+  color: #ffcc00;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: black;
+}
+
+.back-btn {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.back-btn:hover {
+  opacity: 0.7;
+}
+.top-bar {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+.top-bar h1 {
+  margin: 0;
+}
+
+/* іконка назад */
+.back-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: white;
+  text-decoration: none;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.back-icon:hover {
+  background: rgba(255,255,255,0.1);
+}
+.top-bar {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+.title-link {
+  color: white;
+  text-decoration: none;
+  font-size: 50px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.title-link:hover {
+  opacity: 0.7;
+}
+.top-bar {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+.title-link {
+  color: white;
+  text-decoration: none;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.title-link:hover {
+  opacity: 0.7;
+}
+
+/* layout */
+.content {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  align-items: flex-start;
+}
+
+/* ліва частина */
+.left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.left img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* відео */
+.video-link {
+  color: white;
+  text-decoration: none;
+}
+
+.video-link:hover {
+  opacity: 0.7;
+}
+
+/* права частина */
+.right {
+  width: 50%;
+  font-size: 18px;
+  line-height: 1.6;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* картинка зверху */
+.hero img {
+  width: 100%;
+  height: 100vh;   /* повний екран */
+  object-fit: cover;
+}
+
+/* текст під картинкою */
+.hero-text {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  margin: 0;
+}
+
+.hero-text p {
+  font-size: 20px;
+  opacity: 0.8;
+}
+.facts {
+  margin-top: 30px;
+  padding: 15px;
+  background: #1a1a1a;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+/* ефект при наведенні */
+.facts:hover {
+  background: #2a2a2a;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* заголовок */
+.facts h3 {
+  margin-top: 0;
+}
+
+/* кожен пункт */
+.facts li {
+  transition: 0.3s ease;
+  padding: 5px 0;
+}
+
+/* hover на кожен пункт */
+.facts li:hover {
+  color: #b3b3ff;  /* м’який фіолетово-синій */
+  transform: translateX(5px);
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.studio-link {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+html {
+  scroll-behavior: smooth;
+}
+section {
+  transition: 0.4s ease;
+}
+
+section.active {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+}
+@media (max-width: 768px) {
+
+  .styles-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
+.footer {
+  background: #111;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  background: #222;
+}
+
+.footer-links a:hover {
+  background: #ff4d6d;
+  transform: scale(1.05);
+}
+
+.footer-contact a {
+  color: #ff4d6d;
+  font-weight: bold;
+  text-decoration: none;
+}
